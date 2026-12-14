@@ -25,7 +25,7 @@ A closed-loop DC–DC buck converter controlled by an Arduino UNO. It takes a 11
 | Hardware | 11.1 V, 0.232 A | 5.02 V | OLED reading |
 | Hardware | 20.1 V, 0.15 A | 5.07 V | OLED reading |
 
-The output stays at 5.0–5.1 V whether the input is 11 V, 20 V or 30 V, which is the line regulation the closed loop is designed to give.
+The output stays at 5.0–5.1 VDC whether the input is 11 V, 20 V or 30 V, which is the line regulation the closed loop is designed to give.
 
 ## How it works
 
